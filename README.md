@@ -48,25 +48,30 @@ Packages = {
 
 | User | File | Package |
 |------|------|---------|
+| hugoc10 | `arena/arena.lua` | Runtime Arena contest client |
 | hugoocoto | `b/b.lua` | `b` CLI web browser |
-| hugoocoto | `dv/dv.lua` | `dv` directory viewer |
-| hugoocoto | `eqnx/eqnx.lua` | `eqnx` (archived) |
+| hugoc10 | `eqnx/eqnx.lua` | `eqnx` (archived) |
 | hugoocoto | `fetch/fetch.lua` | `fetch` system info fetcher |
 | hugoocoto | `helium/helium.lua` | Helium 0.14.5.1 AppImage |
+| hugoc10 | `hushjack/hushjack.lua` | Hushjack desktop blackjack game |
 | hugoocoto | `infinipaint/infinipaint.lua` | InfiniPaint painting application |
-| hugoocoto | `isf/isf.lua` | `isf` two-way folder sync over ssh |
-| hugoocoto | `mybar/mybar.lua` | `mybar` Wayland status bar |
+| hugoc10 | `isf/isf.lua` | `isf` two-way folder sync over ssh |
+| hugoc10 | `lineit/lineit.lua` | Lineit visual programming editor |
+| hugoocoto | `luc2/luc2.lua` | Lu compiler |
+| hugoc10 | `mybar/mybar.lua` | `mybar` Wayland status bar |
 | hugoocoto | `nvim-nightly/nvim.lua` | Neovim nightly AppImage |
-| hugoocoto | `pdfjoin/pdfjoin.lua` | `pdfjoin` PDF merger |
-| hugoocoto | `send2kodi/send2kodi.lua` | `send2kodi` send links and local media to Kodi |
-| hugoocoto | `st/st.lua` | `st` simple terminal |
-| hugoocoto | `tetris/tetris.lua` | `tetris` terminal game |
+| hugoc10 | `pdf-ai-detect/pdf-ai-detect.lua` | Local PDF AI-text detector |
+| hugoc10 | `pdfjoin/pdfjoin.lua` | `pdfjoin` PDF merger |
+| hugoc10 | `send2kodi/send2kodi.lua` | `send2kodi` send links and local media to Kodi |
+| hugoc10 | `tffpr/tffpr.lua` | TFFPR PDF reader |
 | hugoocoto | `todo/todo.lua` | `todo` task manager |
 | hugoocoto | `vicel/vicel.lua` | `vicel` spreadsheet editor |
 | hugoocoto | `wallpaper/wallpaper.lua` | `wallpaper` for Wayland |
-| hugoocoto | `wl2kodi/wl2kodi.lua` | `wl2kodi` Wayland screen mirroring to Kodi |
+| hugoocoto | `wii-slide-controller/wii-slide-controller.lua` | Wii Remote presentation controller |
+| hugoc10 | `wl2kodi/wl2kodi.lua` | `wl2kodi` Wayland screen mirroring to Kodi |
 | hugoocoto | `yaci/yaci.lua` | `yaci` calculator REPL |
 | hugoocoto | `zrun/zrun.lua` | `zrun` fuzzy launcher |
+| hugoocoto | `zwatch/zwatch.lua` | Watch Typst documents in Zathura |
 
 ## How to contribute
 

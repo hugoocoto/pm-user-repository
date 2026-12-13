@@ -67,6 +67,7 @@ Packages = {
 | hugoocoto | `todo/todo.lua` | `todo` task manager |
 | hugoocoto | `vicel/vicel.lua` | `vicel` spreadsheet editor |
 | hugoocoto | `wallpaper/wallpaper.lua` | `wallpaper` for Wayland |
+| hugoocoto | `webpptx/webpptx.lua` | Open local PowerPoint files in a browser |
 | hugoocoto | `wii-slide-controller/wii-slide-controller.lua` | Wii Remote presentation controller |
 | hugoc10 | `wl2kodi/wl2kodi.lua` | `wl2kodi` Wayland screen mirroring to Kodi |
 | hugoocoto | `yaci/yaci.lua` | `yaci` calculator REPL |

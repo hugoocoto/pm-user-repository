@@ -22,6 +22,7 @@
     { "user": "hugoocoto", "dir": "tui-do",      "file": "tui-do.lua",      "description": "tui-do task manager" },
     { "user": "hugoocoto", "dir": "vicel",       "file": "vicel.lua",       "description": "vicel" },
     { "user": "hugoocoto", "dir": "wallpaper",   "file": "wallpaper.lua",   "description": "wallpaper binary" },
+    { "user": "hugoocoto", "dir": "webpptx", "file": "webpptx.lua", "description": "Open local PowerPoint files in a browser" },
     { "user": "hugoocoto", "dir": "wii-slide-controller", "file": "wii-slide-controller.lua", "description": "Wii Remote presentation controller" },
     { "user": "hugoc10", "dir": "wl2kodi",     "file": "wl2kodi.lua",     "description": "wl2kodi Wayland screen mirroring to Kodi" },
     { "user": "hugoocoto", "dir": "yaci",        "file": "yaci.lua",        "description": "yaci" },

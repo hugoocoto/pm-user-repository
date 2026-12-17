@@ -63,6 +63,7 @@ Packages = {
 | hugoc10 | `pdf-ai-detect/pdf-ai-detect.lua` | Local PDF AI-text detector |
 | hugoc10 | `pdfjoin/pdfjoin.lua` | `pdfjoin` PDF merger |
 | hugoc10 | `send2kodi/send2kodi.lua` | `send2kodi` send links and local media to Kodi |
+| hugoocoto | `sioyek/sioyek.lua` | Sioyek PDF viewer AppImage |
 | hugoc10 | `tffpr/tffpr.lua` | TFFPR PDF reader |
 | hugoocoto | `todo/todo.lua` | `todo` task manager |
 | hugoocoto | `vicel/vicel.lua` | `vicel` spreadsheet editor |

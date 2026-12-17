@@ -17,6 +17,7 @@
     { "user": "hugoc10", "dir": "pdfjoin",     "file": "pdfjoin.lua",     "description": "pdfjoin PDF merging tool" },
     { "user": "hugoocoto", "dir": "raddebugger-linux", "file": "raddebugger-linux.lua", "description": "RAD Debugger built from source" },
     { "user": "hugoc10", "dir": "send2kodi",   "file": "send2kodi.lua",   "description": "send2kodi send links and local media to Kodi" },
+    { "user": "hugoocoto", "dir": "sioyek",    "file": "sioyek.lua",      "description": "Sioyek PDF viewer AppImage" },
     { "user": "hugoc10", "dir": "tffpr", "file": "tffpr.lua", "description": "TFFPR PDF reader" },
     { "user": "hugoocoto", "dir": "todo",        "file": "todo.lua",        "description": "todo" },
     { "user": "hugoocoto", "dir": "tui-do",      "file": "tui-do.lua",      "description": "tui-do task manager" },

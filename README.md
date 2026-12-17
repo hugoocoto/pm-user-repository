@@ -56,6 +56,7 @@ Packages = {
 | hugoc10 | `hushjack/hushjack.lua` | Hushjack desktop blackjack game |
 | hugoocoto | `infinipaint/infinipaint.lua` | InfiniPaint painting application |
 | hugoc10 | `isf/isf.lua` | `isf` two-way folder sync over ssh |
+| hugoocoto | `ladybird/ladybird.lua` | Ladybird web browser AppImage |
 | hugoc10 | `lineit/lineit.lua` | Lineit visual programming editor |
 | hugoocoto | `luc2/luc2.lua` | Lu compiler |
 | hugoc10 | `mybar/mybar.lua` | `mybar` Wayland status bar |

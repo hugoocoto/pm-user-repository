@@ -9,6 +9,7 @@
     { "user": "hugoocoto", "dir": "infinipaint", "file": "infinipaint.lua", "description": "InfiniPaint painting application" },
     { "user": "hugoc10", "dir": "isf",         "file": "isf.lua",         "description": "isf two-way folder sync over ssh" },
     { "user": "hugoocoto", "dir": "kdenlive",    "file": "kdenlive.lua",    "description": "Kdenlive video editor AppImage" },
+    { "user": "hugoocoto", "dir": "ladybird",    "file": "ladybird.lua",    "description": "Ladybird web browser AppImage" },
     { "user": "hugoc10", "dir": "lineit", "file": "lineit.lua", "description": "Lineit visual programming editor" },
     { "user": "hugoocoto", "dir": "luc2", "file": "luc2.lua", "description": "Lu compiler" },
     { "user": "hugoc10", "dir": "mybar",       "file": "mybar.lua",       "description": "mybar Wayland status bar" },
